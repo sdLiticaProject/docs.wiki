@@ -1,0 +1,1 @@
+This wiki is dedicated to specifications and requirements for sdLitica project
