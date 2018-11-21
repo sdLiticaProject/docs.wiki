@@ -5,4 +5,4 @@ This wiki is dedicated to specifications and requirements for sdLitica project
 # Content
 ## Requirements
 1. [Requirements - sdCloud](https://github.com/sdLiticaProject/docs/wiki/Requirements---sdCloud)
-2. [Requirements - UNISINOS](https://github.com/sdLiticaProject/docs/wiki/Requirements---unisinos)
+2. [Requirements - UNISINOS](https://github.com/sdLiticaProject/docs/wiki/Requirements----UNISINOS)
