@@ -1,0 +1,1 @@
+This page contains definition of major work flows and details of key data flows in sdLitica platform.
