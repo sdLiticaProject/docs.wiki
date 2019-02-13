@@ -23,3 +23,89 @@ sdlitica
                                  `--/results ---------------[GET]
                             `--/analytics ------------------[GET]
 ```
+
+# API objects
+
+
+sdLitica REST API operates with two main kinds of object:
+  - EntityPage - When API is returning only on one object (one model, one execution status and so on)
+  - EntityListPage - When API is returning number of object (i.e. list of models)
+
+## EntityPage
+
+Generic structure of the EntityPage response type is shown on the example below.
+
+```
+{
+   "Entity": {
+      "propName1": 13,
+      "propName2": "value 2",
+      /* Other properties of returned entity */
+   },
+   "Links": [
+      {
+         "Type": "Self",
+         "Href": "http://someServer/sdLitica/api/v1/someEntities/entityId"
+      },
+      {
+         "Type": "Canonical",
+         "Href": "http://someServer/sdLitica/api/v1/someEntities/entityId"
+      }
+   ]
+}
+```
+
+This page always contains two parts:
+  - Entity - containing actually data for the requested object
+  - Links - Links to this page (Actually link at which given response was provided)
+
+=== EntityListPage ===
+
+Generic structure of the EntityListPage response type is shown on the example below.
+
+```
+{
+"Entities": [
+      {
+      "propName1": 13,
+      "propName2": "value 2",
+      /* Other properties of returned entity */
+         "Links": [
+            {
+               "Type": "Self",
+               "Href": "http://someServer/sdLitica/api/v1/someEntities/entityId1"
+            },
+            {
+               "Type": "Canonical",
+               "Href": "http://someServer/sdLitica/api/v1/someEntities/entityId1"
+            }
+         ]
+      },
+      {
+      "propName1": 16,
+      "propName2": "value 2",
+      /* Other properties of returned entity */
+         "Links": [
+            {
+               "Type": "Self",
+               "Href": "http://someServer/sdLitica/api/v1/someEntities/entityId2"
+            },
+            {
+               "Type": "Canonical",
+               "Href": "http://someServer/sdLitica/api/v1/someEntities/entityId2"
+            }
+         ]
+      }
+   ],
+   "Links": [
+      {
+         "Type": "Self",
+         "Href": "http://someServer/sdLitica/api/v1/someEntities"
+      },
+      {
+         "Type": "Canonical",
+         "Href": "http://someServer/sdLitica/api/v1/someEntities"
+      }
+   ]
+}
+```
