@@ -26,4 +26,8 @@ Exchange is connected to the queue via a binding having a binding key. Producer 
 3. **Topic**: Topic exchange allows partial match of the keys. For example, if the routing key is “Example.” And binding key is “Example.rabbitmq”, then the message will be delivered to that particular queue. As in this case, there is a partial matching of the keys. 
 4. **Header**: Header exchange is checking of the message headers instead of the routing keys. 
 5. **Default or Nameless**: This is a special type of exchange in RabbitMQ. In this type of exchange, the routing key is compared with the queue name and not with the binding key. When the routing key matches exactly with the queue name, then that particular message is routed on that particular queue. RabbitMQ creates this exchange for every message automatically. 
+
+# Messaging strategy
+
+TBD
  
