@@ -12,6 +12,7 @@ sdlitica
                    |--/logout ------------------------------[POST]
                    |--/me ----------------------------------[GET]
                    |--/register-----------------------------[POST]
+                   |--/activate-----------------------------[POST]
               |--/timeseries -------------------------------[GET,POST]
                       `--/[ts-id] --------------------------[GET,POST,DELETE]
                             |--/data -----------------------[GET,POST]
@@ -92,6 +93,31 @@ Retrieve infomation about user profile. User is identified by a token passed in 
 Response codes:
 * 200 - User was successfuly authenticated and its profile will be returned in response payload
 * 401 - If request was signed with invalid or expired token request will not be authenticated
+
+## Profiles: /api/v1/profile/register
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | POST  |
+### Description
+This method is used for creation of new user account in the system.
+
+Request payload:
+
+    {
+        "UserName": "<userName>",             /* required, unique */
+        "Password": "<password>",             /* required */
+        "Email": "<someUser@example.com>",    /* required, unique, format-checked*/
+        "DisplayName": "John Doe",            /* optional */
+        "Organization": "My cool org",        /* optional */
+        "Position": "Researcher"              /* optional */
+    }
+
+Response codes:
+* 200 - New user account was successfully created
+* 400 - Bad request if some fileds provided by user are invalid
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
 
 ***
 
