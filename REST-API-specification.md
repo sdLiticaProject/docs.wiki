@@ -69,6 +69,18 @@ Response codes:
 * 200 - User was successfully authenticated and response payload will contain access token
 * 401 - Pair Name/Password present in the request doesn't match any profile known to the system
 
+## Profiles: /api/v1/profile/logout
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | POST  |
+### Description
+This method is used to log user out. Practically it means that token, used to authenticate this request will be terminated and removed from the system and it will not be posible to use it in the future.
+
+Response codes:
+* 204 - In case of successful logging out, server will not return any payload
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
 ***
 
 # API objects
