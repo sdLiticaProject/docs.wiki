@@ -136,7 +136,87 @@ Response codes:
 * 400 - Bad request if activation token is not recognized by server
 * 419 - Expired (from [Laravel Framework](https://github.com/laravel/framework)), token recognized by server, but it is expired
 
+## Time-series: GET -> /api/v1/timeseries
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | GET   |
+### Description
+Get a list of time-serieses available for the current user identified by his access token. List of time series entities contains their meta-data and supports regular pagination.
 
+Response codes:
+* 200 - List of time-series was successfully retried from server
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
+## Time-series: POST -> /api/v1/timeseries
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | POST  |
+### Description
+Create a new time-series object for current user.
+
+Request payload:
+
+    {
+        "Name": "Name of the time-series object",         /* required, length:255 */
+        "Description": "Description of the time series",  /* required, length: 2000 */
+        "Tags": [ "tag1", "tag2" ]                        /* list of tags assigned to time series*/
+    }
+
+Response codes:
+* 200 - Time-series was successfully created. Response payload will contain object with assigned id
+* 400 - There were issues with passed data, i.e. required fileds missing or length constraints violated
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
+## Time-series: GET -> /api/v1/timeseries/{ts-id}
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | GET   |
+### Description
+Get details of a time-series entry by its unique id
+
+Response codes:
+* 200 - If time series exists and reacheable for current user - response will contains its details
+* 404 - If time series doesn't exixts or it is not accessbiel by current user
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
+## Time-series: POST -> /api/v1/timeseries/{ts-id}
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | POST  |
+### Description
+Replace metadata for timeseries identified by ts-id.
+
+Request payload:
+
+    {
+        "Name": "Name of the time-series object",         /* required, length:255 */
+        "Description": "Description of the time series",  /* required, length: 2000 */
+        "Tags": [ "tag1", "tag2" ]                        /* list of tags assigned to time series*/
+    }
+
+Response codes:
+* 200 - Time-series was successfully updated. Response payload will contain updated time-series entry
+* 400 - There were issues with passed data, i.e. required fileds missing or length constraints violated
+* 404 - If time series doesn't exixts or it is not accessbiel by current user
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
+
+## Time-series: DELETE -> /api/v1/timeseries/{ts-id}
+| Property       | Value  |
+| -------------- | ------ |
+| Auth required? | Yes    |
+| HTTP method    | DELETE |
+### Description
+Delete metadata for timeseries identified by ts-id with all its assigned/uploaded data.
+
+Response codes:
+* 204 - Time-series was successfully deleted. No response expected from server
+* 404 - If time series doesn't exixts or it is not accessbiel by current user
+* 401 - If request was signed with invalid or expired token request will not be authenticated
 ***
 
 # API objects
