@@ -1,3 +1,23 @@
+- [Overview](#overview)
+- [REST API structure](#rest-api-structure)
+- [Endpoints specification](#endpoints-specification)
+  * [General: /api](#general---api)
+  * [General: /api/vX](#general---api-vx)
+  * [Profiles: /api/v1/profile](#profiles---api-v1-profile)
+  * [Profiles: /api/v1/profile/login](#profiles---api-v1-profile-login)
+  * [Profiles: /api/v1/profile/logout](#profiles---api-v1-profile-logout)
+  * [Profiles: /api/v1/profile/me](#profiles---api-v1-profile-me)
+  * [Profiles: /api/v1/profile/register](#profiles---api-v1-profile-register)
+  * [Profiles: /api/v1/profile/activate](#profiles---api-v1-profile-activate)
+  * [Time-series: GET -> /api/v1/timeseries](#time-series--get-----api-v1-timeseries)
+  * [Time-series: POST -> /api/v1/timeseries](#time-series--post-----api-v1-timeseries)
+  * [Time-series: GET -> /api/v1/timeseries/{ts-id}](#time-series--get-----api-v1-timeseries--ts-id-)
+  * [Time-series: POST -> /api/v1/timeseries/{ts-id}](#time-series--post-----api-v1-timeseries--ts-id-)
+  * [Time-series: DELETE -> /api/v1/timeseries/{ts-id}](#time-series--delete-----api-v1-timeseries--ts-id-)
+- [API objects](#api-objects)
+  * [EntityPage](#entitypage)
+  * [EntityListPage](#entitylistpage)
+
 # Overview
 This page contains an overview of sdLitica platform REST API specification
 
