@@ -97,7 +97,7 @@ Response codes:
 ## Profiles: /api/v1/profile/register
 | Property       | Value |
 | -------------- | ----- |
-| Auth required? | Yes   |
+| Auth required? | No    |
 | HTTP method    | POST  |
 ### Description
 This method is used for creation of new user account in the system.
@@ -116,7 +116,25 @@ Request payload:
 Response codes:
 * 200 - New user account was successfully created
 * 400 - Bad request if some fileds provided by user are invalid
-* 401 - If request was signed with invalid or expired token request will not be authenticated
+
+## Profiles: /api/v1/profile/activate
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | No    |
+| HTTP method    | POST  |
+### Description
+When profile is create it is not activated (in production environemnt) by default. After profile creation email is sent to specified email address with activation code. This API is used to pass token to server to activate profile. It is not possible to login to the profile which is not activated yet.
+
+Request payload:
+
+    {
+        "ActivationToken": "<tokenToActivateAccount>"
+    }
+
+Response codes:
+* 200 - New user account was successfully activated
+* 400 - Bad request if activation token is not recognized by server
+* 419 - Expired (from [Laravel Framework](https://github.com/laravel/framework)), token recognized by server, but it is expired
 
 
 ***
