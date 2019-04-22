@@ -81,6 +81,18 @@ Response codes:
 * 204 - In case of successful logging out, server will not return any payload
 * 401 - If request was signed with invalid or expired token request will not be authenticated
 
+## Profiles: /api/v1/profile/me
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | Yes   |
+| HTTP method    | GET   |
+### Description
+Retrieve infomation about user profile. User is identified by a token passed in request header
+
+Response codes:
+* 200 - User was successfuly authenticated and its profile will be returned in response payload
+* 401 - If request was signed with invalid or expired token request will not be authenticated
+
 ***
 
 # API objects
