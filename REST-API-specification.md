@@ -30,6 +30,7 @@ sdlitica
 | Property       | Value |
 | -------------- | ----- |
 | Auth required? | No    |
+| HTTP method    | GET   |
 ### Description
 Returns a list of available API version
 
@@ -37,6 +38,7 @@ Returns a list of available API version
 | Property       | Value |
 | -------------- | ----- |
 | Auth required? | No    |
+| HTTP method    | GET   |
 ### Description
 Returns a list of endpoints available it version X
 
@@ -44,10 +46,28 @@ Returns a list of endpoints available it version X
 | Property       | Value |
 | -------------- | ----- |
 | Auth required? | No    |
+| HTTP method    | GET   |
 ### Description
 Blank placeholder for profiles API group. This API always returns 204 No Content unless we decide to return anything meaningful :)
 
+## Profiles: /api/v1/profile/login
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | No    |
+| HTTP method    | POST  |
+### Description
+Authenticate a user using login and password pair and get a token to interact with the rest of API's which require authentication
 
+Requets payload:
+
+    {
+        "Name": "<userName>",
+        "Password": "<password>"
+    }
+
+Response codes:
+* 200 - User was successfully authenticated and response payload will contain access token
+* 401 - Pair Name/Password present in the request doesn't match any profile known to the system
 
 ***
 
