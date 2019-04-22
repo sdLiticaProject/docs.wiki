@@ -11,6 +11,7 @@ sdlitica
                    |--/login -------------------------------[POST]
                    |--/logout ------------------------------[POST]
                    |--/me ----------------------------------[GET]
+                   |--/register-----------------------------[POST]
               |--/timeseries -------------------------------[GET,POST]
                       `--/[ts-id] --------------------------[GET,POST,DELETE]
                             |--/data -----------------------[GET,POST]
@@ -23,6 +24,32 @@ sdlitica
                                  `--/results ---------------[GET]
                             `--/analytics ------------------[GET]
 ```
+# Endpoints specification
+
+## General: /api
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | No    |
+### Description
+Returns a list of available API version
+
+## General: /api/vX
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | No    |
+### Description
+Returns a list of endpoints available it version X
+
+## Profiles: /api/v1/profile
+| Property       | Value |
+| -------------- | ----- |
+| Auth required? | No    |
+### Description
+Blank placeholder for profiles API group. This API always returns 204 No Content unless we decide to return anything meaningful :)
+
+
+
+***
 
 # API objects
 
@@ -59,7 +86,7 @@ This page always contains two parts:
   - Entity - containing actually data for the requested object
   - Links - Links to this page (Actually link at which given response was provided)
 
-=== EntityListPage ===
+## EntityListPage
 
 Generic structure of the EntityListPage response type is shown on the example below.
 
