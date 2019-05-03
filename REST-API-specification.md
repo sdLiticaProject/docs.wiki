@@ -199,7 +199,7 @@ Get details of a time-series entry by its unique id
 
 Response codes:
 * 200 - If time series exists and reacheable for current user - response will contains its details
-* 404 - If time series doesn't exixts or it is not accessbiel by current user
+* 404 - If time series doesn't exists or it is not accessible by current user
 * 401 - If request was signed with invalid or expired token request will not be authenticated
 
 ## Time-series: POST -> /api/v1/timeseries/{ts-id}
