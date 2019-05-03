@@ -135,7 +135,7 @@ Request payload:
 
 Response codes:
 * 200 - New user account was successfully created
-* 400 - Bad request if some fileds provided by user are invalid
+* 400 - Bad request if some fields provided by user are invalid
 
 ## Profiles: /api/v1/profile/activate
 | Property       | Value |
@@ -186,7 +186,7 @@ Request payload:
 
 Response codes:
 * 200 - Time-series was successfully created. Response payload will contain object with assigned id
-* 400 - There were issues with passed data, i.e. required fileds missing or length constraints violated
+* 400 - There were issues with passed data, i.e. required fields missing or length constraints violated
 * 401 - If request was signed with invalid or expired token request will not be authenticated
 
 ## Time-series: GET -> /api/v1/timeseries/{ts-id}
@@ -220,7 +220,7 @@ Request payload:
 
 Response codes:
 * 200 - Time-series was successfully updated. Response payload will contain updated time-series entry
-* 400 - There were issues with passed data, i.e. required fileds missing or length constraints violated
+* 400 - There were issues with passed data, i.e. required fields missing or length constraints violated
 * 404 - If time series doesn't exixts or it is not accessbiel by current user
 * 401 - If request was signed with invalid or expired token request will not be authenticated
 
