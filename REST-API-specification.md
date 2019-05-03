@@ -221,7 +221,7 @@ Request payload:
 Response codes:
 * 200 - Time-series was successfully updated. Response payload will contain updated time-series entry
 * 400 - There were issues with passed data, i.e. required fields missing or length constraints violated
-* 404 - If time series doesn't exixts or it is not accessbiel by current user
+* 404 - If time series doesn't exists or it is not accessible by current user
 * 401 - If request was signed with invalid or expired token request will not be authenticated
 
 
@@ -235,7 +235,7 @@ Delete metadata for timeseries identified by ts-id with all its assigned/uploade
 
 Response codes:
 * 204 - Time-series was successfully deleted. No response expected from server
-* 404 - If time series doesn't exixts or it is not accessbiel by current user
+* 404 - If time series doesn't exists or it is not accessible by current user
 * 401 - If request was signed with invalid or expired token request will not be authenticated
 ***
 
