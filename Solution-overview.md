@@ -29,3 +29,24 @@ This page contains overall architecture of sdLitica Time-series analysis platfor
 
 ### Data Processing Network (DPN)
 **Data Processing Network (DPN)** - is a distributed system focused on distributed processing of analytics requests on end-user data. This is a Jenkins-like group of executors which are managed and synchronized via efficient messages-based RabbitMQ cluster.
+
+## Solution Architecture based on Components Definition
+The following image reflects layers, components and projects of the solution code. Moreover, the dependecy of the layers are illustrated by the arrows. 
+In the code, the solution itselfs corresponds a `.sln` file, the layers correspond to folders and, components and projects correspond to `.csproj`.
+
+![Solution Architecture](https://github.com/sdLiticaProject/docs/raw/master/schemas/export/sdLitica-SolutionArchitecture.png)
+
+
+### Layers
+The layers of the architecture were created with the aim of decouple each component and separate them based on responsabilities:
+
+**Apps** - This layer should receives only projects that are runnable, i.e., where the Target Framework is `netcoreapp2.2` or similar and the project corresponds to a REST interface or other project that can be published. These project should reference each corresponding `bootstrap` project. For instance, `sdLitica.Management.WebAPI` will only reference `sdLitica.Management.Bootstrap` project. 
+
+**Infrastruture** - This layer should receives cross-cutting projects, i.e., those projects that aggregate common solution classes, used by many others projects, such as `Utils`, `Exceptions`, `Logs`, `Helpers` and others. 
+Here an exception exists and it is the `bootstrap` project: this project should *never* be referenced by any other project than corresponding project from `Apps` layer. And, the `bootstrap` project should reference every project that must be bootstraped by it (e.g. services, repositories, etc).
+
+**Services** - This layer contains main core projects. These projects should comprise any classes that run business procedure or any amount of code that uses Entities or Repositories or General data or heavy processing. Further, the `controller` classes from Apps layer (inside REST projects) should reference directly a `service` class or through an `interface`. Do not put great amount of code into `controllers`, put into `services`.
+
+**Domain** - This layer contains projects with definitions from Entities, interfaces from repositories (data contracts) and any other classes that represent a `Model` class. These project should *not* reference any other project than `infrastructure` projects. Also, the domain classes should be cohesive.
+
+**Data** - This layer should contains projects that access data sources directly, i.e., SQL database, NoSQL documents, TimeSeries database. Please, note that only these projects should reference external libraries such as MySQL or MongoDB or InfluxDB libraries.
