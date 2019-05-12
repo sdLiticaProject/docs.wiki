@@ -29,3 +29,6 @@ This page contains overall architecture of sdLitica Time-series analysis platfor
 
 ### Data Processing Network (DPN)
 **Data Processing Network (DPN)** - is a distributed system focused on distributed processing of analytics requests on end-user data. This is a Jenkins-like group of executors which are managed and synchronized via efficient messages-based RabbitMQ cluster.
+
+## Solution Code based on Components Definition
+
