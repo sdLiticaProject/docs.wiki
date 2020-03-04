@@ -1,5 +1,9 @@
 Let's keep current progress and plan on this wiki page to easily track where we are
 
+Legend:
+ * ToVerify - most probably it is implemented, we need to check that this item really works
+ * ToImplement - currently missing piece we need to implement
+
 # User Management Story
 
 * Registration of new user via REST API
