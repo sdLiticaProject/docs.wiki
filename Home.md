@@ -10,3 +10,6 @@ This wiki is dedicated to specifications and requirements for sdLitica project
 ## Architecture
 1. [Solution overview](https://github.com/sdLiticaProject/docs/wiki/Solution-overview)
 2. [Information model](https://github.com/sdLiticaProject/docs/wiki/Information-model)
+
+## Planning / Management
+1. [Critical path development](https://github.com/sdLiticaProject/docs/wiki/Development-planning)
