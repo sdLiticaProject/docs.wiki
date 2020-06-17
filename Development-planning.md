@@ -3,10 +3,10 @@
 ## User access to the system
 | # | Description | UI status | API status | Deployment / Infrastructure |
 |:-:|-------------|-----------|------------|-------------------|
-| 1 | User can create a new account in the system  | ? | On review | Verify deployment of MariaDB and DB provisioning |
-| 2 | User can obtain access token for valid email and password  | ? | Done | Verify deployment of MariaDB and DB provisioning |
-| 3 | User is not able to get access token for wrong combination of credentials | ? | Done | Verify deployment of MariaDB and DB provisioning |
-| 4| User is able to logout and decommission API token | ? | Done | Verify deployment of MariaDB and DB provisioning |
+| 1 | User can create a new account in the system  | ? | Done | Deployed to pre-prod |
+| 2 | User can obtain access token for valid email and password  | ? | Done | Deployed to pre-prod |
+| 3 | User is not able to get access token for wrong combination of credentials | ? | Done | Deployed to pre-prod |
+| 4| User is able to logout and decommission API token | ? | Done | Deployed to pre-prod |
 
 ## Time series management
 | # | Description | UI status | API status | Deployment / Infrastructure |
