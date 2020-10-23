@@ -1,0 +1,2 @@
+1. [An Introduction to DataFrame (C#/F#) ](https://devblogs.microsoft.com/dotnet/an-introduction-to-dataframe/)
+2. [Open Machine Learning Course - Topic 9. Part 1. Time series analysis in Python](https://mlcourse.ai/articles/topic9-part1-time-series/)
