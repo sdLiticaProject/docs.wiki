@@ -14,3 +14,6 @@ This wiki is dedicated to specifications and requirements for sdLitica project
 
 ## Planning / Management
 1. [Critical path development](https://github.com/sdLiticaProject/docs/wiki/Development-planning)
+
+## Misc
+1. [Useful links](https://github.com/sdLiticaProject/docs/wiki/Useful-links)
