@@ -63,7 +63,5 @@ Application examples:
 Approaches and solutions:
 
 6. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
-
 7. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
-
 8. [Machine Learning Approaches for Time Series. Part 3. Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
