@@ -51,13 +51,9 @@ Machine learning models/approaches that can be used for time series analysis/for
 Application examples:
 
 1. [Machine learning and time series: Real world applications](https://www.researchgate.net/publication/322002339_Machine_learning_and_time_series_Real_world_applications)
-
 2. [Financial Time Series Forecasting with Deep Learning: A Systematic Literature Review: 2005-2019](https://www.researchgate.net/publication/337671146_Financial_Time_Series_Forecasting_with_Deep_Learning_A_Systematic_Literature_Review_2005-2019)
-
 3. [Application of machine learning time series analysis for prediction COVID-19 pandemic](https://link.springer.com/article/10.1007/s42600-020-00105-4)
-
 4. [Using machine learning to draw inferences from pass location data in soccer](https://onlinelibrary.wiley.com/doi/abs/10.1002/sam.11318)
-
 5. [Drout forecasting based on machine learning of remote sensing and long-range forecast data](https://www.researchgate.net/publication/307529324_DROUGHT_FORECASTING_BASED_ON_MACHINE_LEARNING_OF_REMOTE_SENSING_AND_LONG-RANGE_FORECAST_DATA)
 
 Approaches and solutions:
