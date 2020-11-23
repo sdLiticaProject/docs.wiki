@@ -31,15 +31,25 @@ Detection of irregularity can be performed in almost any area that provides time
 
 # Approaches and solutions
 
-First of all, a distinction between time series analysis and time series forecasting should be made. Time series analysis comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, time series forecasting is the use of a model to predict future values based on previously observed values.
+First of all, a distinction between _time series analysis_ and _time series forecasting_ should be made. _Time series analysis_ comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, _time series forecasting_ is the use of a model to predict future values based on previously observed values.
 
+Machine learning models/approaches that can be used for time series analysis/forecasting:
+* [Random forest](https://en.wikipedia.org/wiki/Random_forest)
+* [Gradient boosting](https://en.wikipedia.org/wiki/Gradient_boosting)
+* [Time delay neural networks (TDNN)](https://en.wikipedia.org/wiki/Time_delay_neural_network)
+in which temporal information can be included through a set of delays that are added to the input, so that the data is represented at different points in time.
+
+* [Recurrent neural network (RNN)](https://en.wikipedia.org/wiki/Recurrent_neural_network)
+> * [Long short-term memory (LSTM)](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+* [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
+* [Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
 ...
 
 # Related publications
 
 Application examples:
 
-1. [Machine learning and time eseries: Real world applications](https://www.researchgate.net/publication/322002339_Machine_learning_and_time_series_Real_world_applications)
+1. [Machine learning and time series: Real world applications](https://www.researchgate.net/publication/322002339_Machine_learning_and_time_series_Real_world_applications)
 
 2. [Financial Time Series Forecasting with Deep Learning: A Systematic Literature Review: 2005-2019](https://www.researchgate.net/publication/337671146_Financial_Time_Series_Forecasting_with_Deep_Learning_A_Systematic_Literature_Review_2005-2019)
 
@@ -51,4 +61,8 @@ Application examples:
 
 Approaches and solutions:
 
-6. [Machine Learning Approaches for Time Series](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
+6. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
+
+7. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
+
+8. [Machine Learning Approaches for Time Series. Part 3. Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
