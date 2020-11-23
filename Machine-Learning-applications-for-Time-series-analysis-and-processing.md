@@ -22,9 +22,11 @@ Machine learning is widely used in bioinformatics and health care. There are lot
 For example, there was research on molecular mechanisms of dental anomalies where machine learning was applied to analyze time series data. What is more, in recent research time series analysis was used to work with genomes [[1](https://www.researchgate.net/publication/337671146_Financial_Time_Series_Forecasting_with_Deep_Learning_A_Systematic_Literature_Review_2005-2019)]. Apart from that, machine learning time series analysis was used for COVID-19 pandemic prediction [[3](https://link.springer.com/article/10.1007/s42600-020-00105-4)].
 
 **Natural disaster forecast**
+
 Machine learning has been applied to disaster management by utilizing social media. As the number of Internet connections grows through mobile technologies, web applications, social media it provides an opportunity to gather, process and analyze real-time georeferenced data. 
 
 **Anomaly detection**
+
 Detection of irregularity can be performed in almost any area that provides time series data, so anomaly detection is an application which has found its extensive usage in many fields of daily life. Sectors like cybernetics, banking and finance, aviation, health care, bioinformatics and others widely use solutions for automated spam detection, credit card frauds based on the usage pattern.
 
 # Approaches and solutions
