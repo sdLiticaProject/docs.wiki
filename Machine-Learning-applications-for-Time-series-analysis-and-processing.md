@@ -36,14 +36,15 @@ First of all, a distinction between _time series analysis_ and _time series fore
 Machine learning models/approaches that can be used for time series analysis/forecasting:
 * [Random forest](https://en.wikipedia.org/wiki/Random_forest)
 * [Gradient boosting](https://en.wikipedia.org/wiki/Gradient_boosting)
-* [Time delay neural networks (TDNN)](https://en.wikipedia.org/wiki/Time_delay_neural_network)
-in which temporal information can be included through a set of delays that are added to the input, so that the data is represented at different points in time.
 
+
+* [Time delay neural networks (TDNN)](https://en.wikipedia.org/wiki/Time_delay_neural_network)
 * [Recurrent neural network (RNN)](https://en.wikipedia.org/wiki/Recurrent_neural_network)
-> * [Long short-term memory (LSTM)](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+    * [Long short-term memory (LSTM)](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
 * [Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
-...
+* [Autoregressive integrated moving average (ARIMA)](https://ru.wikipedia.org/wiki/ARIMA)
+
 
 # Related publications
 
