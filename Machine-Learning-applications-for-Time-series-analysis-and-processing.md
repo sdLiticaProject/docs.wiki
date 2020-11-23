@@ -31,6 +31,8 @@ Detection of irregularity can be performed in almost any area that provides time
 
 # Approaches and solutions
 
+First of all, a distinction between time series analysis and time series forecasting should be made. Time series analysis comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, time series forecasting is the use of a model to predict future values based on previously observed values.
+
 ...
 
 # Related publications
