@@ -29,6 +29,10 @@ Machine learning has been applied to disaster management by utilizing social med
 
 Detection of irregularity can be performed in almost any area that provides time series data, so anomaly detection is an application which has found its extensive usage in many fields of daily life. Sectors like cybernetics, banking and finance, aviation, health care, bioinformatics and others widely use solutions for automated spam detection, credit card frauds based on the usage pattern.
 
+**Correlation search**
+
+Algorithms for efficient correlation search in time series data can be implemented using machine learning. For example, time series can be embedded into a low-dimensional Euclidean space with the use of Fourier transform and neural network. The given space is learned such that time series correlation can be effectively approximated from Euclidean distance between corresponding embedded vectors.
+
 # Approaches and solutions
 
 First of all, a distinction between _time series analysis_ and _time series forecasting_ should be made. _Time series analysis_ comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, _time series forecasting_ is the use of a model to predict future values based on previously observed values.
@@ -55,6 +59,7 @@ Application examples:
 3. [Application of machine learning time series analysis for prediction COVID-19 pandemic](https://link.springer.com/article/10.1007/s42600-020-00105-4)
 4. [Using machine learning to draw inferences from pass location data in soccer](https://onlinelibrary.wiley.com/doi/abs/10.1002/sam.11318)
 5. [Drout forecasting based on machine learning of remote sensing and long-range forecast data](https://www.researchgate.net/publication/307529324_DROUGHT_FORECASTING_BASED_ON_MACHINE_LEARNING_OF_REMOTE_SENSING_AND_LONG-RANGE_FORECAST_DATA)
+6. [Learning Correlation Space for Time Series](https://arxiv.org/pdf/1802.03628.pdf)
 
 Approaches and solutions:
 
