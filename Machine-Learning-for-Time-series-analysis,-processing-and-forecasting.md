@@ -57,17 +57,28 @@ Application examples:
 1. [Machine learning and time series: Real world applications](https://www.researchgate.net/publication/322002339_Machine_learning_and_time_series_Real_world_applications)
 2. [Financial Time Series Forecasting with Deep Learning: A Systematic Literature Review: 2005-2019](https://www.researchgate.net/publication/337671146_Financial_Time_Series_Forecasting_with_Deep_Learning_A_Systematic_Literature_Review_2005-2019)
 
-This paper provides a literature review on Deep Learning studies for financial time series forecasting implementations. The studies are categorized according to their intended forecasting implementation areas (e.g. index, forex, commodity forecasting) and grouped based on their Deep Learning model choices (e.g. Convolutional Neural Networks (CNNs), Deep Belief Networks (DBNs), Long-Short Term Memory (LSTM)). Apart from that, this paper highlights the possible opportunities for future research in the financial area.
+    This paper provides a literature review on Deep Learning studies for financial time series forecasting implementations. The studies are categorized according to their intended forecasting implementation areas (e.g. index, forex, commodity forecasting) and grouped based on their Deep Learning model choices (e.g. Convolutional Neural Networks (CNNs), Deep Belief Networks (DBNs), Long-Short Term Memory (LSTM)). Apart from that, this paper highlights the possible opportunities for future research in the financial area.
 
-3. [Application of machine learning time series analysis for prediction COVID-19 pandemic](https://link.springer.com/article/10.1007/s42600-020-00105-4)
+ 3. [Application of machine learning time series analysis for prediction COVID-19 pandemic](https://link.springer.com/article/10.1007/s42600-020-00105-4)
 
+    This study uses Machine Learning models to decompose and predict the worldwide adjustment of COVID-19 mortality. The research is provided with 5 months of data (January 2020–May 2020) and using this data tries to forecast the number of deaths for the future using Autoregressive Moving-Average model (ARMA), Autoregressive Integrated Moving Average model (ARIMA), Holt's linear trends and Wavelet-Based Forecasting model. Contains no information about the methods, only the results - just an example of an application.
 
 4. [Using machine learning to draw inferences from pass location data in soccer](https://onlinelibrary.wiley.com/doi/abs/10.1002/sam.11318)
+
+    This paper presents two approaches to analyzing pass event data in soccer.  In this study, the teams are characterized by where on the pitch they attempt passes, and can be identified by their passing styles. The paper uses pass locations to classify teams and predict shots. Apart from that, there are the weights of the predictive model used to rank players by the value of their passes.
+
 5. [Drout forecasting based on machine learning of remote sensing and long-range forecast data](https://www.researchgate.net/publication/307529324_DROUGHT_FORECASTING_BASED_ON_MACHINE_LEARNING_OF_REMOTE_SENSING_AND_LONG-RANGE_FORECAST_DATA)
+
+     This paper presents drought forecasting models to provide high-resolution drought information based on drought indicators for ungauged areas. The developed models predict drought indices of the 6-month Standardized Precipitation Index (SPI6) and the 6-month Standardized Precipitation Evapotranspiration Index (SPEI6). In the research, an interpolation method based on multiquadric spline was tested as well as three Machine Learning models: Decision Tree, Random Forest and Extremely Randomized Trees. The methods were tested to enhance the provision of drought initial conditions based on remote sensing data. Machine Learning-based methods performed better than interpolation methods for both classification and regression, and the methods using climatology data outperformed the methods using long-range forecast. The model based on climatological data and the Machine Learning method outperformed overall. 
+
 6. [Learning Correlation Space for Time Series](https://arxiv.org/pdf/1802.03628.pdf)
+
+    A general approximation framework is proposed in this paper. It can be used for a variety of correlation search queries in time series datasets. Fourier transform and neural network are used to embed time series into low-dimensional Euclidean space, and construct
+nearest neighbour search structures in the embedding space for time series indexing to speed up queries. This method’s accuracy can be guaranteed under certain regularity conditions. Apart from that, there are some directions for further work suggested in this paper and several interesting observations found during the research described.
 
 Approaches and solutions:
 
 6. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
 7. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
 8. [Machine Learning Approaches for Time Series. Part 3. Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
+9. [A Wavelet-Based Method for Time Series Forecasting](https://www.researchgate.net/publication/261023245_A_Wavelet-Based_Method_for_Time_Series_Forecasting)
