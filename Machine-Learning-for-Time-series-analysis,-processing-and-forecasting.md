@@ -80,6 +80,11 @@ nearest neighbour search structures in the embedding space for time series index
 
     This paper presents two approaches to analyzing pass event data in soccer.  In this study, the teams are characterized by where on the pitch they attempt passes, and can be identified by their passing styles. The paper uses pass locations to classify teams and predict shots. Apart from that, there are the weights of the predictive model used to rank players by the value of their passes.
 
+7. [Embarrassingly Parallel Time Series Analysis for Large Scale Weak Memory Systems](https://arxiv.org/pdf/1511.06493.pdf)
+    * Theoretical background on time series analysis, estimators, motivation
+    * A general programming paradigm for weak memory estimation
+
+    Shown how weak memory models in time series analysis can be estimated and used in the context of big distributed data sets. Identifying how many lagged values are necessary to the calibration of the model the user wants to implement is a necessary preliminary step. It paves the way to building up a distributed set of overlapping partitions.
 
 
 Approaches and solutions:
