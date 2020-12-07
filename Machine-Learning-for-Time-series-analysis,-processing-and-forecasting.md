@@ -99,9 +99,11 @@ nearest neighbour search structures in the embedding space for time series index
     Shown how weak memory models in time series analysis can be estimated and used in the context of big distributed data sets. Identifying how many lagged values are necessary to the calibration of the model the user wants to implement is a necessary preliminary step. It paves the way to building up a distributed set of overlapping partitions.
 
 
+
 Approaches and solutions:
 
-6. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
-7. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
-8. [Machine Learning Approaches for Time Series. Part 3. Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
-9. [A Wavelet-Based Method for Time Series Forecasting](https://www.researchgate.net/publication/261023245_A_Wavelet-Based_Method_for_Time_Series_Forecasting)
+1. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
+2. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
+3. [Machine Learning Approaches for Time Series. Part 3. Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
+4. [A Wavelet-Based Method for Time Series Forecasting](https://www.researchgate.net/publication/261023245_A_Wavelet-Based_Method_for_Time_Series_Forecasting)
+5. [Uncertain Prediction for Slope Displacement Time-Series Using Gaussian Process Machine Learning](https://www.researchgate.net/publication/330768376_Uncertain_Prediction_for_Slope_Displacement_Time-Series_Using_Gaussian_Process_Machine_Learning)
