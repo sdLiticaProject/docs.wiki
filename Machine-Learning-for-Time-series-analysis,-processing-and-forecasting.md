@@ -37,6 +37,17 @@ Algorithms for efficient correlation search in time series data can be implement
 
 First of all, a distinction between _time series analysis_ and _time series forecasting_ should be made. _Time series analysis_ comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, _time series forecasting_ is the use of a model to predict future values based on previously observed values.
 
+**Time Representation for Processing**
+
+By definition, a _time series_ is a series of data points that are listed in time order. A time series can be regarded as a sequence of discrete-time data and covers a continuous time interval. Correct ordering within a time series is very important because there is a dependency on time.
+
+When we deal with data that has a temporal extent, one way to represent time is to explicitly associate the serial order with one dimensionality of the data. Time series data differs from cross-sectional data in the way that there exist a natural temporal ordering of the observations. It is also distinct from spatial data where the observations typically relate to geographical locations.
+
+In data processing, the serial nature of temporal data is at odds with the parallel nature of digital computation. Therefore, a common approach of processing temporal data is the attempt to "parallelize time" by giving it a _spatial representation_ - the temporal data is sequentially segmented into vectors with a fixed length where time is explicitly represented as one dimension. This approach, however, requires some interface with the world, which buffers the input, so that it can be presented all at once. Furthermore, this approach does not easily distinguish a relative temporal position from an absolute temporal position. The spatial representation of time treats time as an explicit part of the input.
+
+The relative temporal structure can be reserved in the face of absolute temporal displacements if time is represented implicitly by its effects on processing rather than explicitly as in a spatial representation. For this purpose, the processing system should contain dynamic properties that are responsive to temporal sequences. One approach to implement these properties is to employ recurrent links in order to provide _networks with dynamic memory_.
+
+
 Machine learning models/approaches that can be used for time series analysis/forecasting:
 * [Random forest](https://en.wikipedia.org/wiki/Random_forest)
 * [Gradient boosting](https://en.wikipedia.org/wiki/Gradient_boosting)
@@ -48,6 +59,7 @@ Machine learning models/approaches that can be used for time series analysis/for
 * [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
 * [Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
 * [Autoregressive integrated moving average (ARIMA)](https://ru.wikipedia.org/wiki/ARIMA)
+
 
 
 # Related publications
