@@ -110,3 +110,8 @@ Approaches and solutions:
 6. [Time-Series Forecasting](https://www.researchgate.net/publication/228145036_Time-Series_Forecasting)
 
     Overview of non-ML approaches. This technical note introduces approaches to forecasting in general, simple moving averages and exponential smoothing, accounting for seasonality in forecasting, accounting for trend in forecasting, and implementing a forecasting model. Holt and Winter models for exponential smoothing are included.
+
+7. [Deep Neural Network Ensembles for Time Series Classification](https://arxiv.org/abs/1903.06602v2)
+8. [Recurrent Neural Networks for Multivariate Time Series with Missing Values](https://arxiv.org/abs/1606.01865v2)
+9. [Deep Learning For Time Series Classification](https://arxiv.org/pdf/2010.00567v1.pdf)
+    It's something big and smart. Need to check it out thoroughly.
