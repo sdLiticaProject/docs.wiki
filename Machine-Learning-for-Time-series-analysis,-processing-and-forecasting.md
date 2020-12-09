@@ -103,6 +103,7 @@ nearest neighbour search structures in the embedding space for time series index
 Approaches and solutions:
 
 0. [Time-Series Forecasting](https://www.researchgate.net/publication/228145036_Time-Series_Forecasting)
+
 Overview of non-ML approaches. This technical note introduces approaches to forecasting in general, simple moving averages and exponential smoothing, accounting for seasonality in forecasting, accounting for trend in forecasting, and implementing a forecasting model. Holt and Winter models for exponential smoothing are included.
 1. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
 2. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
