@@ -98,9 +98,13 @@ nearest neighbour search structures in the embedding space for time series index
 
     Shown how weak memory models in time series analysis can be estimated and used in the context of big distributed data sets. Identifying how many lagged values are necessary to the calibration of the model the user wants to implement is a necessary preliminary step. It paves the way to building up a distributed set of overlapping partitions.
 
+8. [Time series analysis with apache spark and its applications to energy informatics](https://energyinformatics.springeropen.com/articles/10.1186/s42162-018-0043-1)
+
+    Shows the approach to Apache spark and its work with time series.
 
 
 Approaches and solutions:
+
 0. [Machine Learning Strategies for Time Series Forecasting](https://www.researchgate.net/publication/236941795_Machine_Learning_Strategies_for_Time_Series_Forecasting)
 1. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
 2. [Machine Learning Approaches for Time Series. Part 2. TCN](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
@@ -115,3 +119,9 @@ Approaches and solutions:
 8. [Recurrent Neural Networks for Multivariate Time Series with Missing Values](https://arxiv.org/abs/1606.01865v2)
 9. [Deep Learning For Time Series Classification](https://arxiv.org/pdf/2010.00567v1.pdf)
     It's something big and smart. Need to check it out thoroughly.
+
+Forecasting problem
+1. [Unsupervised Pre-training of a Deep LSTM-based Stacked Autoencoder for Multivariate Time Series Forecasting Problems](https://www.researchgate.net/publication/337930543_Unsupervised_Pre-training_of_a_Deep_LSTM-based_Stacked_Autoencoder_for_Multivariate_Time_Series_Forecasting_Problems)
+2. [The Multi-Rule & Real-Time Training Neural Network Model for Time Series Forecasting Problem](https://www.researchgate.net/publication/251826524_The_Multi-Rule_Real-Time_Training_Neural_Network_Model_for_Time_Series_Forecasting_Problem)
+3. [Data Envelopment Analysis for Selection of the Fitness Function in Evolutionary Algorithms Applied to Time Series Forecasting Problem](https://www.researchgate.net/publication/271419869_Data_Envelopment_Analysis_for_Selection_of_the_Fitness_Function_in_Evolutionary_Algorithms_Applied_to_Time_Series_Forecasting_Problem)
+4. [Taxonomy of Time Series Forecasting Problems](https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/#:~:text=A%20time%20series%20forecasting%20problem%20in%20which%20you%20want%20to,regression%20type%20predictive%20modeling%20problem.&text=%E2%80%9D%7D%20are%20categories.-,A%20time%20series%20forecasting%20problem%20in%20which%20you%20want%20to,classification%20type%20predictive%20modeling%20problem.)
