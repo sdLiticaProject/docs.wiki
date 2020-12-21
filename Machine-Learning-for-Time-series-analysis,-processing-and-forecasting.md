@@ -37,7 +37,7 @@ Algorithms for efficient correlation search in time series data can be implement
 
 First of all, a distinction between _time series analysis_ and _time series forecasting_ should be made. _Time series analysis_ comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, _time series forecasting_ is the use of a model to predict future values based on previously observed values.
 
-**Time Representation for Processing**
+## Time Representation for Processing*
 
 By definition, a _time series_ is a series of data points that are listed in time order. A time series can be regarded as a sequence of discrete-time data and covers a continuous time interval. Correct ordering within a time series is very important because there is a dependency on time.
 
@@ -47,6 +47,38 @@ In data processing, the serial nature of temporal data is at odds with the paral
 
 The relative temporal structure can be reserved in the face of absolute temporal displacements if time is represented implicitly by its effects on processing rather than explicitly as in a spatial representation. For this purpose, the processing system should contain dynamic properties that are responsive to temporal sequences. One approach to implement these properties is to employ recurrent links in order to provide _networks with dynamic memory_.
 
+## RNN
+
+Recurrent neural networks are networks with loops in them for previously gathered information to persist. Traditional neural networks throw everything away and start thinking from scratch again on every step. They don't have persistence.
+
+<p align="center">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-rolled.png" width="10%">
+</p>
+
+A recurrent neural network can be thought of as multiple copies of the same network, each passing a message to a successor. This chain-like nature reveals that recurrent neural networks are intimately related to sequences and lists. They’re the natural architecture of neural network to use for such data.
+
+<p align="center">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-unrolled.png" width="40%">
+</p>
+
+**RNN disadvantage**
+
+RNNs work great in situations where the gap between the relevant information and the place that it’s needed is small. For example, consider a language model trying to predict the next word based on the previous ones. If we are trying to predict the last word in “the clouds are in the sky,” we don’t need any further context – it’s pretty obvious the next word is going to be sky.
+
+However, recurrent neural networks struggle with long term dependencies: as that gap grows, RNNs become unable to learn to connect the information. Consider trying to predict the last word in the text “I grew up in France ... [lots of text] ... I speak fluent French.” Recent information suggests that the next word is probably the name of a language, but if we want to narrow down which language, we need the context of France, from further back. The gap between the relevant information and the point where it is needed can become extremely large.
+
+<p align="center">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-longtermdependencies.png" width="40%">
+</p>
+
+In theory, RNNs are absolutely capable of handling such “long-term dependencies.” A human could carefully pick parameters for them to solve toy problems of this form. Sadly, in practice, RNNs don’t seem to be able to learn them.
+
+
+That is where LSTM is useful.
+
+## LSTM Networks
+
+Long Short Term Memory networks are a special kind of RNN, capable of learning long-term dependencies.
 
 Machine learning models/approaches that can be used for time series analysis/forecasting:
 * [Random forest](https://en.wikipedia.org/wiki/Random_forest)
