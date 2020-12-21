@@ -37,7 +37,7 @@ Algorithms for efficient correlation search in time series data can be implement
 
 First of all, a distinction between _time series analysis_ and _time series forecasting_ should be made. _Time series analysis_ comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Whereas, _time series forecasting_ is the use of a model to predict future values based on previously observed values.
 
-## Time Representation for Processing*
+### Time Representation for Processing
 
 By definition, a _time series_ is a series of data points that are listed in time order. A time series can be regarded as a sequence of discrete-time data and covers a continuous time interval. Correct ordering within a time series is very important because there is a dependency on time.
 
@@ -47,7 +47,7 @@ In data processing, the serial nature of temporal data is at odds with the paral
 
 The relative temporal structure can be reserved in the face of absolute temporal displacements if time is represented implicitly by its effects on processing rather than explicitly as in a spatial representation. For this purpose, the processing system should contain dynamic properties that are responsive to temporal sequences. One approach to implement these properties is to employ recurrent links in order to provide _networks with dynamic memory_.
 
-## RNN
+### RNN
 
 Recurrent neural networks are networks with loops in them for previously gathered information to persist. Traditional neural networks throw everything away and start thinking from scratch again on every step. They don't have persistence.
 
@@ -73,12 +73,34 @@ However, recurrent neural networks struggle with long term dependencies: as that
 
 In theory, RNNs are absolutely capable of handling such “long-term dependencies.” A human could carefully pick parameters for them to solve toy problems of this form. Sadly, in practice, RNNs don’t seem to be able to learn them.
 
-
-That is where LSTM is useful.
-
-## LSTM Networks
+### LSTM Networks
 
 Long Short Term Memory networks are a special kind of RNN, capable of learning long-term dependencies.
+
+LSTMs has the chain like structure as well as standard RNNs. However, the repeating module has a different structure. Instead of having a single neural network layer, there are four, interacting in a very special way.
+
+<p align="center">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-chain.png" width="50%">
+</p>
+<p align="center">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM2-notation.png" width="30%">
+</p>
+
+**Core idea of LSTMs**
+
+The key to LSTMs is the cell state, the horizontal line running through the top of the diagram.
+
+The cell state is kind of like a conveyor belt. It runs straight down the entire chain, with only some minor linear interactions.
+The LSTM does have the ability to remove or add information to the cell state, carefully regulated by structures called gates.
+Gates are a way to optionally let information through. They are composed out of a sigmoid neural net layer and a pointwise multiplication operation.
+
+The sigmoid layer outputs numbers between zero and one, describing how much of each component should be let through. A value of zero means “let nothing through,” while a value of one means “let everything through!”
+
+An LSTM has three of these gates, to protect and control the cell state.
+<p align="center">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-C-line.png" width="50%">
+</p>
+
 
 Machine learning models/approaches that can be used for time series analysis/forecasting:
 * [Random forest](https://en.wikipedia.org/wiki/Random_forest)
@@ -91,7 +113,6 @@ Machine learning models/approaches that can be used for time series analysis/for
 * [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
 * [Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
 * [Autoregressive integrated moving average (ARIMA)](https://ru.wikipedia.org/wiki/ARIMA)
-
 
 
 # Related publications
