@@ -52,7 +52,7 @@ The relative temporal structure can be reserved in the face of absolute temporal
 Recurrent neural networks are networks with loops in them for previously gathered information to persist. Traditional neural networks throw everything away and start thinking from scratch again on every step. They don't have persistence.
 
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-rolled.png" width="20%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-rolled.png" width="10%">
 </p>
 
 A recurrent neural network can be thought of as multiple copies of the same network, each passing a message to a successor. This chain-like nature reveals that recurrent neural networks are intimately related to sequences and lists. They’re the natural architecture of neural network to use for such data.
