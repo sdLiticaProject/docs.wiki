@@ -47,6 +47,19 @@ In data processing, the serial nature of temporal data is at odds with the paral
 
 The relative temporal structure can be reserved in the face of absolute temporal displacements if time is represented implicitly by its effects on processing rather than explicitly as in a spatial representation. For this purpose, the processing system should contain dynamic properties that are responsive to temporal sequences. One approach to implement these properties is to employ recurrent links in order to provide _networks with dynamic memory_.
 
+Machine learning models/approaches that can be used for time series analysis/forecasting:
+* [Random forest](https://en.wikipedia.org/wiki/Random_forest)
+* [Gradient boosting](https://en.wikipedia.org/wiki/Gradient_boosting)
+
+
+* [Time delay neural networks (TDNN)](https://en.wikipedia.org/wiki/Time_delay_neural_network)
+* [Recurrent neural network (RNN)](https://en.wikipedia.org/wiki/Recurrent_neural_network)
+    * [Long short-term memory (LSTM)](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+* [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
+* [Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
+* [Autoregressive integrated moving average (ARIMA)](https://ru.wikipedia.org/wiki/ARIMA)
+
+
 ### RNN
 
 Recurrent neural networks are networks with loops in them for previously gathered information to persist. Traditional neural networks throw everything away and start thinking from scratch again on every step. They don't have persistence.
@@ -100,19 +113,6 @@ An LSTM has three of these gates, to protect and control the cell state.
 <p align="center">
  <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-C-line.png" width="60%">
 </p>
-
-
-Machine learning models/approaches that can be used for time series analysis/forecasting:
-* [Random forest](https://en.wikipedia.org/wiki/Random_forest)
-* [Gradient boosting](https://en.wikipedia.org/wiki/Gradient_boosting)
-
-
-* [Time delay neural networks (TDNN)](https://en.wikipedia.org/wiki/Time_delay_neural_network)
-* [Recurrent neural network (RNN)](https://en.wikipedia.org/wiki/Recurrent_neural_network)
-    * [Long short-term memory (LSTM)](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
-* [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
-* [Beat tracking algorithm](https://dida.do/blog/beat-tracking-with-deep-neural-networks)
-* [Autoregressive integrated moving average (ARIMA)](https://ru.wikipedia.org/wiki/ARIMA)
 
 
 # Related publications
