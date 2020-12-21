@@ -112,14 +112,13 @@ nearest neighbour search structures in the embedding space for time series index
 4. [A Wavelet-Based Method for Time Series Forecasting](https://www.researchgate.net/publication/261023245_A_Wavelet-Based_Method_for_Time_Series_Forecasting)
 5. [Uncertain Prediction for Slope Displacement Time-Series Using Gaussian Process Machine Learning](https://www.researchgate.net/publication/330768376_Uncertain_Prediction_for_Slope_Displacement_Time-Series_Using_Gaussian_Process_Machine_Learning)
 6. [Time-Series Forecasting](https://www.researchgate.net/publication/228145036_Time-Series_Forecasting)
-7. [How LSTM’s work](https://medium.com/@izzygrandic/how-lstms-work-263ac4e412ba)
-
     Overview of non-ML approaches. This technical note introduces approaches to forecasting in general, simple moving averages and exponential smoothing, accounting for seasonality in forecasting, accounting for trend in forecasting, and implementing a forecasting model. Holt and Winter models for exponential smoothing are included.
 
 7. [Deep Neural Network Ensembles for Time Series Classification](https://arxiv.org/abs/1903.06602v2)
 8. [Recurrent Neural Networks for Multivariate Time Series with Missing Values](https://arxiv.org/abs/1606.01865v2)
 9. [Deep Learning For Time Series Classification](https://arxiv.org/pdf/2010.00567v1.pdf)
     It's something big and smart. Need to check it out thoroughly.
+10. [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 
 **Forecasting problem**
 1. [Unsupervised Pre-training of a Deep LSTM-based Stacked Autoencoder for Multivariate Time Series Forecasting Problems](https://www.researchgate.net/publication/337930543_Unsupervised_Pre-training_of_a_Deep_LSTM-based_Stacked_Autoencoder_for_Multivariate_Time_Series_Forecasting_Problems)
