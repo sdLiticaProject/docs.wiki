@@ -52,13 +52,13 @@ The relative temporal structure can be reserved in the face of absolute temporal
 Recurrent neural networks are networks with loops in them for previously gathered information to persist. Traditional neural networks throw everything away and start thinking from scratch again on every step. They don't have persistence.
 
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-rolled.png" width="10%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-rolled.png" width="20%">
 </p>
 
 A recurrent neural network can be thought of as multiple copies of the same network, each passing a message to a successor. This chain-like nature reveals that recurrent neural networks are intimately related to sequences and lists. They’re the natural architecture of neural network to use for such data.
 
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-unrolled.png" width="40%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-unrolled.png" width="50%">
 </p>
 
 **RNN disadvantage**
@@ -68,7 +68,7 @@ RNNs work great in situations where the gap between the relevant information and
 However, recurrent neural networks struggle with long term dependencies: as that gap grows, RNNs become unable to learn to connect the information. Consider trying to predict the last word in the text “I grew up in France ... [lots of text] ... I speak fluent French.” Recent information suggests that the next word is probably the name of a language, but if we want to narrow down which language, we need the context of France, from further back. The gap between the relevant information and the point where it is needed can become extremely large.
 
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-longtermdependencies.png" width="40%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/RNN-longtermdependencies.png" width="50%">
 </p>
 
 In theory, RNNs are absolutely capable of handling such “long-term dependencies.” A human could carefully pick parameters for them to solve toy problems of this form. Sadly, in practice, RNNs don’t seem to be able to learn them.
@@ -80,10 +80,10 @@ Long Short Term Memory networks are a special kind of RNN, capable of learning l
 LSTMs has the chain like structure as well as standard RNNs. However, the repeating module has a different structure. Instead of having a single neural network layer, there are four, interacting in a very special way.
 
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-chain.png" width="50%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-chain.png" width="60%">
 </p>
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM2-notation.png" width="30%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM2-notation.png" width="40%">
 </p>
 
 **Core idea of LSTMs**
@@ -98,7 +98,7 @@ The sigmoid layer outputs numbers between zero and one, describing how much of e
 
 An LSTM has three of these gates, to protect and control the cell state.
 <p align="center">
- <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-C-line.png" width="50%">
+ <img src="https://colah.github.io/posts/2015-08-Understanding-LSTMs/img/LSTM3-C-line.png" width="60%">
 </p>
 
 
