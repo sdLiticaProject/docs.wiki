@@ -112,6 +112,7 @@ nearest neighbour search structures in the embedding space for time series index
 4. [A Wavelet-Based Method for Time Series Forecasting](https://www.researchgate.net/publication/261023245_A_Wavelet-Based_Method_for_Time_Series_Forecasting)
 5. [Uncertain Prediction for Slope Displacement Time-Series Using Gaussian Process Machine Learning](https://www.researchgate.net/publication/330768376_Uncertain_Prediction_for_Slope_Displacement_Time-Series_Using_Gaussian_Process_Machine_Learning)
 6. [Time-Series Forecasting](https://www.researchgate.net/publication/228145036_Time-Series_Forecasting)
+7. [How LSTM’s work](https://medium.com/@izzygrandic/how-lstms-work-263ac4e412ba)
 
     Overview of non-ML approaches. This technical note introduces approaches to forecasting in general, simple moving averages and exponential smoothing, accounting for seasonality in forecasting, accounting for trend in forecasting, and implementing a forecasting model. Holt and Winter models for exponential smoothing are included.
 
