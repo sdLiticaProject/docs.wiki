@@ -64,7 +64,7 @@ Machine learning models/approaches that can be used for time series analysis/for
 
 # Related publications
 
-Application examples:
+**Application examples**
 
 1. [Machine learning and time series: Real world applications](https://www.researchgate.net/publication/322002339_Machine_learning_and_time_series_Real_world_applications)
 
@@ -103,7 +103,7 @@ nearest neighbour search structures in the embedding space for time series index
     Shows the approach to Apache spark and its work with time series.
 
 
-Approaches and solutions:
+**Approaches and solutions**
 
 0. [Machine Learning Strategies for Time Series Forecasting](https://www.researchgate.net/publication/236941795_Machine_Learning_Strategies_for_Time_Series_Forecasting)
 1. [Machine Learning Approaches for Time Series. Part 1. LSTM](https://dida.do/blog/machine-learning-approaches-for-time-series#:~:text=In%20machine%20learning%2C%20there%20are,the%20data%20is%20represented%20at)
@@ -120,7 +120,7 @@ Approaches and solutions:
 9. [Deep Learning For Time Series Classification](https://arxiv.org/pdf/2010.00567v1.pdf)
     It's something big and smart. Need to check it out thoroughly.
 
-Forecasting problem
+**Forecasting problem**
 1. [Unsupervised Pre-training of a Deep LSTM-based Stacked Autoencoder for Multivariate Time Series Forecasting Problems](https://www.researchgate.net/publication/337930543_Unsupervised_Pre-training_of_a_Deep_LSTM-based_Stacked_Autoencoder_for_Multivariate_Time_Series_Forecasting_Problems)
 2. [The Multi-Rule & Real-Time Training Neural Network Model for Time Series Forecasting Problem](https://www.researchgate.net/publication/251826524_The_Multi-Rule_Real-Time_Training_Neural_Network_Model_for_Time_Series_Forecasting_Problem)
 3. [Data Envelopment Analysis for Selection of the Fitness Function in Evolutionary Algorithms Applied to Time Series Forecasting Problem](https://www.researchgate.net/publication/271419869_Data_Envelopment_Analysis_for_Selection_of_the_Fitness_Function_in_Evolutionary_Algorithms_Applied_to_Time_Series_Forecasting_Problem)
