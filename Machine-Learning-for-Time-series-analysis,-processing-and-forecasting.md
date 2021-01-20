@@ -179,3 +179,9 @@ nearest neighbour search structures in the embedding space for time series index
 2. [The Multi-Rule & Real-Time Training Neural Network Model for Time Series Forecasting Problem](https://www.researchgate.net/publication/251826524_The_Multi-Rule_Real-Time_Training_Neural_Network_Model_for_Time_Series_Forecasting_Problem)
 3. [Data Envelopment Analysis for Selection of the Fitness Function in Evolutionary Algorithms Applied to Time Series Forecasting Problem](https://www.researchgate.net/publication/271419869_Data_Envelopment_Analysis_for_Selection_of_the_Fitness_Function_in_Evolutionary_Algorithms_Applied_to_Time_Series_Forecasting_Problem)
 4. [Taxonomy of Time Series Forecasting Problems](https://machinelearningmastery.com/taxonomy-of-time-series-forecasting-problems/#:~:text=A%20time%20series%20forecasting%20problem%20in%20which%20you%20want%20to,regression%20type%20predictive%20modeling%20problem.&text=%E2%80%9D%7D%20are%20categories.-,A%20time%20series%20forecasting%20problem%20in%20which%20you%20want%20to,classification%20type%20predictive%20modeling%20problem.)
+
+***
+
+If you are enough lazy to read all this info you can just watch the video :)
+* [Introduction to Forecasting in Machine Learning and Deep Learning](https://youtu.be/bn8rVBuIcFg)
+* [Two Effective Algorithms for Time Series Forecasting](https://youtu.be/VYpAodcdFfA)
