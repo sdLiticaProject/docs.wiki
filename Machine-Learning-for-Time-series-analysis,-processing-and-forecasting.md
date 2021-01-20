@@ -53,6 +53,7 @@ Machine learning models/approaches that can be used for time series analysis/for
 
 
 * [Time delay neural networks (TDNN)](https://en.wikipedia.org/wiki/Time_delay_neural_network)
+* [Feedforward neural network (FNN)](https://en.wikipedia.org/wiki/Feedforward_neural_network)
 * [Recurrent neural network (RNN)](https://en.wikipedia.org/wiki/Recurrent_neural_network)
     * [Long short-term memory (LSTM)](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [Temporal convolutional network (TCN)](https://dida.do/blog/temporal-convolutional-networks-for-sequence-modeling)
