@@ -11,3 +11,11 @@ By default on a first phase, it is required to provide following:
 1. Interpolation of each time-series
 2. Approximation of each passed time-series
 3. Etrapolation of each passed time-series
+
+# Use-cases
+
+## Basic model results analysis
+
+As a user of sdCloud platform I'm working with my models there. When I'm executing a model - as a result I'm getting a model execution results which are represented by a time-series table that contains set of mandatory and model-specific columns. Mandatory columns are Time and Time delta. Model specific columns depend on model definition.
+
+To get more rich experience with sdCloud I want to be able to pass model execution results to the sdLitica platfrom to get interpolation and approximation equations for selected columns from model execution results and see them back in sdCloud ui in model execution results section.
