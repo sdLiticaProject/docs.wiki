@@ -182,6 +182,6 @@ nearest neighbour search structures in the embedding space for time series index
 
 ***
 
-If you are enough lazy to read all this info you can just watch the video :)
+If you are too lazy to read all this info you can just watch the video :)
 * [Introduction to Forecasting in Machine Learning and Deep Learning](https://youtu.be/bn8rVBuIcFg)
 * [Two Effective Algorithms for Time Series Forecasting](https://youtu.be/VYpAodcdFfA)
